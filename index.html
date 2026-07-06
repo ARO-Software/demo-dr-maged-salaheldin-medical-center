@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dr Maged Salaheldin Medical Center — Consultant Dermatology & Aesthetics, Dubai</title>
+<meta name="description" content="Consultant-led dermatology and aesthetic medicine in Dubai Healthcare City. Skin health, laser, injectables and rejuvenation with Dr Maged Salaheldin. Book an appointment on WhatsApp." />
+<meta name="theme-color" content="#123B37" />
+<meta property="og:title" content="Dr Maged Salaheldin Medical Center" />
+<meta property="og:description" content="Consultant-led dermatology & aesthetics in Dubai Healthcare City." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+/* ============ TOKENS ============ */
+:root{
+  --porcelain:#F4F0E9;
+  --paper:#FBF9F4;
+  --clay:#E9DECC;
+  --clay-soft:#F0E7D8;
+  --petrol:#123B37;
+  --petrol-deep:#0D2B28;
+  --petrol-soft:#1C4A45;
+  --ink:#1B2622;
+  --muted:#556059;
+  --honey:#B0813F;
+  --honey-bright:#C79A57;
+  --line:#DDD5C6;
+  --line-dark:rgba(244,240,233,.16);
+
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ar:"IBM Plex Sans Arabic","Hanken Grotesk",sans-serif;
+
+  --wrap:1140px;
+  --pad:clamp(20px,5vw,64px);
+  --nav-h:66px;
+
+  --r-sm:10px;
+  --r-md:16px;
+  --r-lg:24px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+
+/* ============ BASE ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 14px);-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  background:var(--porcelain);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:clamp(1rem,.96rem + .3vw,1.075rem);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2.5px solid var(--honey);outline-offset:3px;border-radius:4px}
+.container{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:var(--pad)}
+.section{padding-block:clamp(64px,9vw,116px)}
+
+/* ============ TYPE ============ */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.6em;
+  font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--honey);flex-wrap:wrap;max-width:100%;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.7}
+.eyebrow.on-dark{color:var(--honey-bright)}
+.ar{font-family:var(--ar);direction:rtl;unicode-bidi:isolate}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em;color:var(--petrol)}
+h1{font-size:clamp(2.5rem,1.7rem + 4.2vw,4.6rem);font-optical-sizing:auto}
+h2{font-size:clamp(2rem,1.5rem + 2.4vw,3.2rem)}
+h3{font-size:clamp(1.25rem,1.1rem + .6vw,1.5rem)}
+.lede{font-size:clamp(1.075rem,1.02rem + .4vw,1.28rem);color:var(--muted);line-height:1.62;max-width:44ch}
+em.mark{font-style:italic;color:var(--honey)}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  min-height:52px;padding:.85em 1.5em;border-radius:100px;
+  font-weight:600;font-size:1rem;letter-spacing:.01em;border:1px solid transparent;
+  transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease);
+  will-change:transform;
+}
+.btn svg{width:1.15em;height:1.15em;flex:none}
+.btn-primary{background:var(--petrol);color:var(--porcelain);box-shadow:0 10px 24px -14px rgba(18,59,55,.7)}
+.btn-primary:hover{background:var(--petrol-soft);transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(18,59,55,.85)}
+.btn-ghost{background:transparent;color:var(--petrol);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--petrol);transform:translateY(-2px)}
+.btn-honey{background:var(--honey-bright);color:var(--petrol-deep);font-weight:700}
+.btn-honey:hover{background:#d4a862;transform:translateY(-2px);box-shadow:0 16px 30px -16px rgba(199,154,87,.8)}
+.btn-outline-light{background:transparent;color:var(--porcelain);border-color:var(--line-dark)}
+.btn-outline-light:hover{border-color:var(--honey-bright);transform:translateY(-2px)}
+
+/* ============ HEADER ============ */
+.header{position:fixed;inset:0 0 auto;z-index:100;transition:background .4s var(--ease),box-shadow .4s var(--ease),backdrop-filter .4s var(--ease)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:var(--nav-h);transition:height .4s var(--ease)}
+.header.scrolled{background:rgba(244,240,233,.86);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line),0 12px 30px -24px rgba(18,59,55,.5)}
+.header.scrolled .header-inner{height:58px}
+
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--petrol)}
+.brand .ring{width:38px;height:38px;flex:none;transition:transform .5s var(--ease)}
+.brand:hover .ring{transform:rotate(-8deg)}
+.brand-word{display:flex;flex-direction:column;line-height:1.05}
+.brand-word b{font-family:var(--serif);font-weight:500;font-size:1.04rem;letter-spacing:-.01em}
+.brand-word span{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--honey);font-weight:600}
+
+.nav{display:none;align-items:center;gap:1.9rem}
+.nav a{font-size:.95rem;font-weight:500;color:var(--petrol);position:relative;padding-block:.4rem}
+.nav a::after{content:"";position:absolute;left:0;bottom:.1rem;width:100%;height:1px;background:var(--honey);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.header-cta{display:none}
+.header-cta .btn{min-height:44px;padding:.55em 1.15em;font-size:.92rem}
+
+/* ============ HERO ============ */
+.hero{position:relative;padding-top:calc(var(--nav-h) + clamp(28px,7vw,60px));padding-bottom:clamp(40px,7vw,72px);overflow:hidden}
+.hero::before{content:"";position:absolute;top:-18%;right:-14%;width:min(60vw,520px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle at 40% 40%,rgba(199,154,87,.16),transparent 62%);pointer-events:none;z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;gap:clamp(28px,5vw,48px)}
+.hero-copy{max-width:620px}
+.hero .ar-top{font-family:var(--ar);direction:rtl;font-size:1.05rem;color:var(--muted);margin-bottom:1.1rem;font-weight:500}
+.hero h1{margin:.7rem 0 1.3rem}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.hero .cta-row .btn{flex:1 1 auto;min-width:min(100%,240px)}
+
+.trust{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;margin-top:2.3rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.trust-item{display:flex;align-items:center;gap:.5rem;font-size:.86rem;color:var(--muted);font-weight:500}
+.trust-item svg{width:15px;height:15px;color:var(--honey);flex:none}
+.trust-item b{color:var(--petrol);font-weight:600}
+
+/* hero media */
+.hero-media{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/3;box-shadow:0 34px 60px -34px rgba(18,59,55,.6)}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center;
+  filter:grayscale(.42) sepia(.16) contrast(1.04) brightness(1.02) saturate(.9);transform:scale(1.02)}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(150deg,rgba(18,59,55,.42),rgba(18,59,55,.08) 55%,rgba(176,129,63,.16));mix-blend-mode:multiply}
+.hero-badge{position:absolute;left:16px;bottom:16px;z-index:2;display:flex;align-items:center;gap:.55rem;
+  background:rgba(251,249,244,.94);backdrop-filter:blur(6px);padding:.6rem .95rem;border-radius:100px;box-shadow:0 12px 26px -16px rgba(18,59,55,.7)}
+.hero-badge .stars{color:var(--honey);letter-spacing:.05em;font-size:.9rem}
+.hero-badge small{font-size:.78rem;color:var(--muted);font-weight:600}
+.hero-badge b{color:var(--petrol);font-weight:700}
+
+/* ============ MARQUEE STRIP ============ */
+.strip{background:var(--petrol);color:var(--porcelain)}
+.strip .container{display:flex;flex-wrap:wrap;justify-content:center;gap:.9rem 2.4rem;padding-block:clamp(20px,3vw,30px)}
+.strip span{font-family:var(--serif);font-size:clamp(1rem,.9rem + .5vw,1.35rem);letter-spacing:.01em;display:flex;align-items:center;gap:.9rem;color:var(--porcelain)}
+.strip span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--honey-bright);flex:none}
+
+/* ============ ABOUT ============ */
+.about-grid{display:grid;gap:clamp(30px,5vw,60px);align-items:center}
+.about-media{position:relative;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:4/5;max-width:440px;
+  box-shadow:0 30px 56px -34px rgba(18,59,55,.55);order:-1}
+/* photo-3 is a promo collage: crop tightly to the doctor's face only */
+.doc-crop{position:absolute;inset:0;background-image:url("assets/photo-3.jpg");background-repeat:no-repeat;
+  background-size:285%;background-position:72% 20%;
+  filter:grayscale(.26) sepia(.09) contrast(1.03) saturate(.96)}
+.about-media::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(18,59,55,0) 52%,rgba(18,59,55,.4));mix-blend-mode:multiply}
+.about-media figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:1.1rem 1.2rem;color:var(--porcelain)}
+.about-media figcaption b{font-family:var(--serif);font-size:1.15rem;font-weight:500;display:block}
+.about-media figcaption span{font-size:.8rem;letter-spacing:.02em;opacity:.9}
+
+.about-copy h2{margin:.9rem 0 .5rem}
+.about-role{font-size:1.02rem;color:var(--honey);font-weight:600;margin-bottom:1.4rem}
+.about-copy p{color:var(--muted);margin-bottom:1.1rem;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.6rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:600;color:var(--petrol);
+  background:var(--paper);border:1px solid var(--line);padding:.5rem .9rem;border-radius:100px}
+.chip svg{width:14px;height:14px;color:var(--honey)}
+
+/* ============ SERVICES ============ */
+.services{background:linear-gradient(180deg,var(--clay-soft),var(--porcelain))}
+.services .head{max-width:640px;margin-bottom:clamp(36px,5vw,60px)}
+.services .head h2{margin:.9rem 0 1rem}
+.services .head p{color:var(--muted)}
+.menu{display:grid;gap:clamp(26px,3.5vw,44px)}
+.menu-group{border-top:1px solid var(--line);padding-top:1.5rem}
+.menu-group .g-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;margin-bottom:1.1rem}
+.menu-group h3{color:var(--petrol)}
+.menu-group .g-ar{font-family:var(--ar);direction:rtl;color:var(--honey);font-size:1rem;font-weight:500;white-space:nowrap}
+.menu-group ul{list-style:none;display:grid;gap:.15rem}
+.menu-group li{display:flex;align-items:baseline;gap:.75rem;padding:.62rem 0;border-bottom:1px dashed var(--line);color:var(--ink)}
+.menu-group li:last-child{border-bottom:0}
+.menu-group li .dot{width:6px;height:6px;border-radius:50%;background:var(--honey);flex:none;transform:translateY(-2px)}
+.menu-group li span{font-weight:500}
+.svc-note{margin-top:clamp(30px,4vw,48px);display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.5rem;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r-md);padding:1.3rem 1.5rem}
+.svc-note p{color:var(--muted);font-size:.95rem;flex:1 1 260px;min-width:0}
+.svc-note b{color:var(--petrol)}
+
+/* ============ GALLERY ============ */
+.gallery .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:clamp(28px,4vw,44px)}
+.gallery .head h2{margin-top:.7rem}
+.gallery .head p{color:var(--muted);max-width:34ch}
+.gal-grid{display:grid;gap:14px}
+.gal-item{position:relative;overflow:hidden;border-radius:var(--r-md);aspect-ratio:4/5;box-shadow:0 20px 40px -30px rgba(18,59,55,.5)}
+.gal-item img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) sepia(.1) contrast(1.03) saturate(.95);
+  transition:transform 1.1s var(--ease),filter .6s var(--ease)}
+.gal-item:hover img{transform:scale(1.07);filter:grayscale(.12) sepia(.05) contrast(1.05)}
+.gal-item.portrait .doc-crop{transition:transform 1.1s var(--ease)}
+.gal-item.portrait:hover .doc-crop{transform:scale(1.07)}
+.gal-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem 1.1rem .95rem;color:var(--porcelain);
+  font-size:.85rem;font-weight:600;letter-spacing:.01em;z-index:2;
+  background:linear-gradient(180deg,rgba(18,59,55,0),rgba(13,43,40,.72))}
+
+/* ============ VISIT (hours + map) ============ */
+.visit{background:var(--petrol);color:var(--porcelain)}
+.visit h2,.visit h3{color:var(--porcelain)}
+.visit-grid{display:grid;gap:clamp(28px,4vw,48px)}
+.visit .eyebrow{color:var(--honey-bright)}
+.visit-panel h2{margin:.9rem 0 1.6rem}
+.hours{list-style:none;border-top:1px solid var(--line-dark)}
+.hours li{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--line-dark)}
+.hours .day{font-weight:500;color:var(--porcelain)}
+.hours .time{color:rgba(244,240,233,.72);font-variant-numeric:tabular-nums;font-size:.95rem}
+.hours li.closed .time{color:var(--honey-bright);font-weight:600}
+.status{display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.4rem;padding:.45rem .9rem;border-radius:100px;
+  background:rgba(244,240,233,.08);border:1px solid var(--line-dark);font-size:.85rem;font-weight:600}
+.status .pulse{width:9px;height:9px;border-radius:50%;background:var(--honey-bright);flex:none;position:relative}
+.status.open .pulse{background:#7ED0A0}
+.status.open .pulse::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #7ED0A0;animation:ping 2s ease-out infinite}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.9);opacity:0}}
+.addr{margin:1.7rem 0 1.3rem;display:flex;gap:.7rem;align-items:flex-start;color:rgba(244,240,233,.85);font-size:.98rem}
+.addr svg{width:19px;height:19px;color:var(--honey-bright);flex:none;margin-top:.2rem}
+
+.map-wrap{position:relative;border-radius:var(--r-md);overflow:hidden;min-height:320px;box-shadow:0 26px 50px -30px rgba(0,0,0,.6);border:1px solid var(--line-dark)}
+.map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.18) contrast(1.02)}
+
+/* ============ BOOK / CONTACT ============ */
+.book{background:var(--porcelain);position:relative;overflow:hidden}
+.book-card{position:relative;background:var(--petrol-deep);color:var(--porcelain);border-radius:var(--r-lg);
+  padding:clamp(34px,6vw,72px) var(--pad);text-align:center;overflow:hidden}
+.book-card::before{content:"";position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:min(90%,640px);aspect-ratio:1;
+  background:radial-gradient(circle,rgba(199,154,87,.2),transparent 60%);pointer-events:none}
+.book-card>*{position:relative;z-index:1}
+.book-card .eyebrow{color:var(--honey-bright)}
+.book-card h2{color:var(--porcelain);margin:1rem auto 1rem;max-width:16ch}
+.book-card p{color:rgba(244,240,233,.82);max-width:46ch;margin:0 auto 2rem}
+.book-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.book-cta .btn{min-width:min(100%,260px)}
+.book-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 2rem;margin-top:2.4rem;padding-top:1.8rem;border-top:1px solid var(--line-dark)}
+.book-meta a,.book-meta span{display:inline-flex;align-items:center;gap:.55rem;font-size:.92rem;color:rgba(244,240,233,.85);font-weight:500}
+.book-meta svg{width:16px;height:16px;color:var(--honey-bright)}
+
+/* ============ FOOTER ============ */
+.footer{background:var(--porcelain);border-top:1px solid var(--line);padding-block:clamp(38px,5vw,56px)}
+.footer-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem}
+.footer .brand .ring{width:34px;height:34px}
+.foot-note{font-size:.85rem;color:var(--muted);text-align:right}
+.foot-note a{color:var(--petrol);font-weight:600;border-bottom:1px solid var(--honey);padding-bottom:1px;transition:color .3s var(--ease)}
+.foot-note a:hover{color:var(--honey)}
+.foot-links{display:flex;flex-wrap:wrap;gap:1.2rem}
+.foot-links a{font-size:.85rem;color:var(--muted);font-weight:500}
+.foot-links a:hover{color:var(--petrol)}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}
+.reveal.d2{transition-delay:.16s}
+.reveal.d3{transition-delay:.24s}
+
+/* hero entrance */
+.hero-copy>*{opacity:0;transform:translateY(20px);animation:rise .95s var(--ease) forwards}
+.hero-copy>*:nth-child(1){animation-delay:.05s}
+.hero-copy>*:nth-child(2){animation-delay:.15s}
+.hero-copy>*:nth-child(3){animation-delay:.25s}
+.hero-copy>*:nth-child(4){animation-delay:.35s}
+.hero-copy>*:nth-child(5){animation-delay:.45s}
+.hero-media{opacity:0;animation:rise 1.1s var(--ease) .3s forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* ============ RESPONSIVE ============ */
+@media(min-width:620px){
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-item:first-child{grid-column:1 / -1;aspect-ratio:16/8}
+}
+@media(min-width:880px){
+  .nav{display:flex}
+  .header-cta{display:block}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}
+  .hero .cta-row .btn{flex:0 0 auto;min-width:auto}
+  .about-grid{grid-template-columns:.85fr 1.15fr}
+  .about-media{order:0}
+  .menu{grid-template-columns:repeat(2,1fr);gap:clamp(30px,3vw,52px)}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+  .gal-item:first-child{grid-column:auto;aspect-ratio:4/5}
+  .visit-grid{grid-template-columns:.9fr 1.1fr;align-items:stretch}
+  .map-wrap{min-height:100%}
+}
+@media(min-width:1040px){
+  .hero h1{letter-spacing:-.02em}
+}
+
+/* ============ REDUCED MOTION ============ */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .hero-copy>*,.hero-media{opacity:1!important;transform:none!important;animation:none!important}
+  .status.open .pulse::after{animation:none!important;display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Dr Maged Salaheldin Medical Center — home">
+      <svg class="ring" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" stroke="#123B37" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="14" stroke="#B0813F" stroke-width="1"/>
+        <text x="20" y="25.4" text-anchor="middle" font-family="Fraunces,serif" font-size="14.5" fill="#123B37" font-weight="500">MS</text>
+      </svg>
+      <span class="brand-word">
+        <b>Dr Maged Salaheldin</b>
+        <span>Medical Center</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">The Consultant</a>
+      <a href="#services">Treatments</a>
+      <a href="#gallery">Inside</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary" href="https://wa.me/971527995277?text=Hello%20Dr%20Maged%20Salaheldin%20Medical%20Center%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.16c-.25.7-1.44 1.33-1.98 1.36-.53.06-1.02.25-3.42-.72-2.9-1.14-4.75-4.09-4.9-4.28-.14-.19-1.17-1.55-1.17-2.96 0-1.41.74-2.1 1-2.39.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.62.48.25.6.83 2.06.9 2.21.07.14.11.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.32.07.12.07.66-.18 1.36Z"/></svg>
+        Book
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="ar-top ar">مركز د. ماجد صلاح الدين الطبي</p>
+      <span class="eyebrow">Dubai Healthcare City</span>
+      <h1 id="hero-title">Your skin, in <em class="mark">expert</em> hands.</h1>
+      <p class="lede">A consultant-led dermatology and aesthetic clinic in the heart of Dubai — where medical precision meets a calm, unhurried approach to how you look and feel.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/971527995277?text=Hello%20Dr%20Maged%20Salaheldin%20Medical%20Center%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.16c-.25.7-1.44 1.33-1.98 1.36-.53.06-1.02.25-3.42-.72-2.9-1.14-4.75-4.09-4.9-4.28-.14-.19-1.17-1.55-1.17-2.96 0-1.41.74-2.1 1-2.39.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.62.48.25.6.83 2.06.9 2.21.07.14.11.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.32.07.12.07.66-.18 1.36Z"/></svg>
+          Book an appointment
+        </a>
+        <a class="btn btn-ghost" href="#services">Explore treatments</a>
+      </div>
+      <div class="trust">
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.8 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2Z"/></svg><b>4.6</b>&nbsp;on Google</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><b>Dubai Healthcare City</b></span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Consultant dermatologist</span>
+        <span class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Open 6 days a week</span>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="assets/photo-1.jpg" width="800" height="600" alt="The calm, light-filled interior of Dr Maged Salaheldin Medical Center in Dubai Healthcare City." fetchpriority="high" />
+      <div class="hero-badge">
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <small><b>4.6</b> rated · Dubai</small>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<!-- STRIP -->
+<section class="strip" aria-label="Areas of care">
+  <div class="container">
+    <span>Dermatology</span>
+    <span>Aesthetic Medicine</span>
+    <span>Laser &amp; Skin</span>
+    <span>Anti-Ageing</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <figure class="about-media reveal" role="img" aria-label="Dr Maged Salaheldin, consultant dermatologist and aesthetic physician.">
+      <div class="doc-crop"></div>
+      <figcaption><b>Dr Maged Salaheldin</b><span>Consultant Dermatologist &amp; Aesthetic Physician</span></figcaption>
+    </figure>
+    <div class="about-copy reveal d1">
+      <span class="eyebrow">The Consultant · <span class="ar">الطبيب</span></span>
+      <h2 id="about-title">Care that begins with a proper diagnosis.</h2>
+      <p class="about-role">Consultant Dermatologist &amp; Aesthetic Physician</p>
+      <p>For patients across Dubai, Dr Maged Salaheldin brings years of clinical experience in dermatology, aesthetic medicine and skin health. His approach is diagnostic first: understand the skin, explain the options in plain language, and recommend only what genuinely helps — whether that is a medical treatment plan or a subtle aesthetic refinement.</p>
+      <p>Care spans medical and cosmetic dermatology, laser and skin rejuvenation, injectables and anti-ageing, alongside discreet men's health consultations — all delivered in a private, unhurried setting in Dubai Healthcare City.</p>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Dermatology</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Aesthetic Medicine</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Laser &amp; Skin</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Men's Health</span>
+        <span class="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17.8 5.9 20.4l1.5-6.8L2.2 9l6.9-.7L12 2Z"/></svg>4.6 on Google</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="head reveal">
+      <span class="eyebrow">Treatments · <span class="ar">العلاجات</span></span>
+      <h2 id="services-title">A full menu of skin and aesthetic care.</h2>
+      <p>Medical dermatology and considered aesthetics under one roof. Every plan starts with a consultation, so treatments are matched to your skin — never sold from a list.</p>
+    </div>
+
+    <div class="menu">
+      <div class="menu-group reveal">
+        <div class="g-head"><h3>Aesthetic &amp; Anti-Ageing</h3><span class="g-ar ar">التجميل</span></div>
+        <ul>
+          <li><span class="dot"></span><span>Anti-wrinkle injections</span></li>
+          <li><span class="dot"></span><span>Dermal fillers &amp; lip enhancement</span></li>
+          <li><span class="dot"></span><span>Skin boosters &amp; mesotherapy</span></li>
+          <li><span class="dot"></span><span>Thread lifts &amp; facial profiling</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group reveal d1">
+        <div class="g-head"><h3>Skin Health</h3><span class="g-ar ar">الجلدية</span></div>
+        <ul>
+          <li><span class="dot"></span><span>Acne &amp; acne-scar treatment</span></li>
+          <li><span class="dot"></span><span>Pigmentation &amp; melasma</span></li>
+          <li><span class="dot"></span><span>Eczema, psoriasis &amp; rosacea</span></li>
+          <li><span class="dot"></span><span>Mole &amp; skin-lesion checks</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group reveal">
+        <div class="g-head"><h3>Laser &amp; Rejuvenation</h3><span class="g-ar ar">الليزر</span></div>
+        <ul>
+          <li><span class="dot"></span><span>Laser hair removal</span></li>
+          <li><span class="dot"></span><span>Laser skin resurfacing</span></li>
+          <li><span class="dot"></span><span>Pigment &amp; vascular laser</span></li>
+          <li><span class="dot"></span><span>Skin tightening &amp; firming</span></li>
+        </ul>
+      </div>
+
+      <div class="menu-group reveal d1">
+        <div class="g-head"><h3>Facials, Peels &amp; Confidential Care</h3><span class="g-ar ar">العناية</span></div>
+        <ul>
+          <li><span class="dot"></span><span>Signature hydrating facials</span></li>
+          <li><span class="dot"></span><span>Medical-grade chemical peels</span></li>
+          <li><span class="dot"></span><span>PRP skin &amp; hair therapy</span></li>
+          <li><span class="dot"></span><span>Discreet men's health consultations</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="svc-note reveal">
+      <p>Not sure where to start? <b>Book a consultation</b> and Dr Maged will assess your skin and talk you through the right plan.</p>
+      <a class="btn btn-primary" href="https://wa.me/971527995277?text=Hello%2C%20I%27d%20like%20to%20book%20a%20skin%20consultation%20at%20Dr%20Maged%20Salaheldin%20Medical%20Center." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.16c-.25.7-1.44 1.33-1.98 1.36-.53.06-1.02.25-3.42-.72-2.9-1.14-4.75-4.09-4.9-4.28-.14-.19-1.17-1.55-1.17-2.96 0-1.41.74-2.1 1-2.39.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.62.48.25.6.83 2.06.9 2.21.07.14.11.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.32.07.12.07.66-.18 1.36Z"/></svg>
+        Book a consultation
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="head reveal">
+      <div>
+        <span class="eyebrow">Inside · <span class="ar">المركز</span></span>
+        <h2 id="gallery-title">A calm, private clinic.</h2>
+      </div>
+      <p>Purpose-built rooms and a quiet reception in Dubai Healthcare City.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal-item reveal">
+        <img src="assets/photo-2.jpg" width="800" height="1000" alt="Reception desk at Dr Maged Salaheldin Medical Center." loading="lazy" />
+        <figcaption>Reception &amp; welcome</figcaption>
+      </figure>
+      <figure class="gal-item reveal d1">
+        <img src="assets/photo-1.jpg" width="800" height="1000" alt="Bright treatment corridor inside the clinic." loading="lazy" />
+        <figcaption>Treatment corridor</figcaption>
+      </figure>
+      <figure class="gal-item portrait reveal d2" role="img" aria-label="Dr Maged Salaheldin, consultant dermatologist.">
+        <div class="doc-crop"></div>
+        <figcaption>Your consultant</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="section visit" id="visit" aria-labelledby="visit-title">
+  <div class="container visit-grid">
+    <div class="visit-panel reveal">
+      <span class="eyebrow">Visit · <span class="ar">الزيارة</span></span>
+      <h2 id="visit-title">Opening hours &amp; location</h2>
+      <div class="status" id="statusBadge"><span class="pulse"></span><span id="statusText">Open 6 days a week</span></div>
+      <ul class="hours">
+        <li><span class="day">Monday – Thursday</span><span class="time">10:00 AM – 10:00 PM</span></li>
+        <li class="closed"><span class="day">Friday</span><span class="time">Closed</span></li>
+        <li><span class="day">Saturday</span><span class="time">10:00 AM – 10:00 PM</span></li>
+        <li><span class="day">Sunday</span><span class="time">10:00 AM – 10:00 PM</span></li>
+      </ul>
+      <p class="addr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Dubai Healthcare City, Building 27, Block B, Office 401 — Dubai, UAE
+      </p>
+      <a class="btn btn-honey" href="https://maps.google.com/?cid=1160024975379827237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11 22 2l-9 19-2-8-8-2Z"/></svg>
+        Get directions
+      </a>
+    </div>
+    <div class="map-wrap reveal d1">
+      <iframe src="https://maps.google.com/maps?q=25.2315449,55.326582300000005&z=17&hl=en&output=embed" title="Map to Dr Maged Salaheldin Medical Center, Dubai Healthcare City" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="section book" id="book" aria-labelledby="book-title">
+  <div class="container">
+    <div class="book-card reveal">
+      <span class="eyebrow">Book · <span class="ar">احجز موعدك</span></span>
+      <h2 id="book-title">Ready when you are.</h2>
+      <p>Message the clinic on WhatsApp and the team will confirm a time that suits you. Consultations are unhurried and completely private.</p>
+      <div class="book-cta">
+        <a class="btn btn-honey" href="https://wa.me/971527995277?text=Hello%20Dr%20Maged%20Salaheldin%20Medical%20Center%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.16c-.25.7-1.44 1.33-1.98 1.36-.53.06-1.02.25-3.42-.72-2.9-1.14-4.75-4.09-4.9-4.28-.14-.19-1.17-1.55-1.17-2.96 0-1.41.74-2.1 1-2.39.25-.28.55-.35.73-.35.18 0 .37 0 .53.01.17.01.4-.06.62.48.25.6.83 2.06.9 2.21.07.14.11.31.02.5-.09.19-.14.31-.28.47-.14.17-.29.37-.42.5-.14.14-.28.28-.12.55.16.28.72 1.19 1.55 1.92 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.17-.19.7-.81.89-1.09.18-.28.37-.23.62-.14.25.09 1.6.76 1.87.9.28.14.46.21.53.32.07.12.07.66-.18 1.36Z"/></svg>
+          Book on WhatsApp
+        </a>
+        <a class="btn btn-outline-light" href="tel:+971527995277">Call +971 52 799 5277</a>
+      </div>
+      <div class="book-meta">
+        <a href="tel:+971527995277"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg>+971 52 799 5277</a>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>Dubai Healthcare City, Bldg 27</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a class="brand" href="#top" aria-label="Dr Maged Salaheldin Medical Center">
+      <svg class="ring" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" stroke="#123B37" stroke-width="1.2"/>
+        <circle cx="20" cy="20" r="14" stroke="#B0813F" stroke-width="1"/>
+        <text x="20" y="25.4" text-anchor="middle" font-family="Fraunces,serif" font-size="14.5" fill="#123B37" font-weight="500">MS</text>
+      </svg>
+      <span class="brand-word">
+        <b>Dr Maged Salaheldin</b>
+        <span>Medical Center · Dubai</span>
+      </span>
+    </a>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#about">The Consultant</a>
+      <a href="#services">Treatments</a>
+      <a href="#visit">Visit</a>
+      <a href="#book">Book</a>
+    </nav>
+    <p class="foot-note"><a href="https://www.aro.solutions" target="_blank" rel="noopener">Demo by ARO Solutions</a></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Sticky condensing header */
+  var header = document.getElementById("header");
+  var onScroll = function(){ header.classList.toggle("scrolled", window.scrollY > 24); };
+  var ticking = false;
+  window.addEventListener("scroll", function(){
+    if(!ticking){ window.requestAnimationFrame(function(){ onScroll(); ticking=false; }); ticking=true; }
+  }, {passive:true});
+  onScroll();
+
+  /* Scroll reveal */
+  var items = document.querySelectorAll(".reveal");
+  if(reduce || !("IntersectionObserver" in window)){
+    items.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold:0.14, rootMargin:"0px 0px -8% 0px"});
+    items.forEach(function(el){ io.observe(el); });
+  }
+
+  /* Open / Closed status in Dubai time (Fri closed, 10:00–22:00) */
+  try{
+    var parts = new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Dubai",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+    var wd, hh=0, mm=0;
+    parts.forEach(function(p){
+      if(p.type==="weekday") wd=p.value;
+      if(p.type==="hour") hh=parseInt(p.value,10);
+      if(p.type==="minute") mm=parseInt(p.value,10);
+    });
+    if(hh===24) hh=0;
+    var t = hh + mm/60;
+    var isFriday = (wd==="Fri");
+    var open = !isFriday && t>=10 && t<22;
+    var badge = document.getElementById("statusBadge");
+    var txt = document.getElementById("statusText");
+    if(open){ badge.classList.add("open"); txt.textContent = "Open now · until 10:00 PM"; }
+    else if(isFriday){ txt.textContent = "Closed today · open Saturday 10 AM"; }
+    else { txt.textContent = "Closed now · open daily 10 AM – 10 PM"; }
+  }catch(e){ /* leave default label */ }
+})();
+</script>
+</body>
+</html>

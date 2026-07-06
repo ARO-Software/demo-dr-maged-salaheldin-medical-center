@@ -1,0 +1,18 @@
+{
+  "name": "Dr Maged Salaheldin Medical Center",
+  "slug": "dr-maged-salaheldin-medical-center",
+  "category": "skin care clinic",
+  "lang": "en",
+  "whatsapp": "https://wa.me/971527995277",
+  "phone_display": "+971 52 799 5277",
+  "address": "Dubai Healthcare City, Building 27, Block B, Office 401 - Dubai - UAE",
+  "hours": {
+    "mon_thu": "10:00 AM - 10:00 PM",
+    "fri": "Closed",
+    "sat": "10:00 AM - 10:00 PM",
+    "sun": "10:00 AM - 10:00 PM"
+  },
+  "map_embed": "https://maps.google.com/maps?q=25.2315449,55.326582300000005&z=17&hl=en&output=embed",
+  "maps_url": "https://maps.google.com/?cid=1160024975379827237&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "demo_url": "https://aro-software.github.io/demo-dr-maged-salaheldin-medical-center/"
+}
